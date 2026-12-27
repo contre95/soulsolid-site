@@ -1,0 +1,186 @@
+time=2026-12-27T11:37:40.769Z level=INFO msg="Starting job" name="Directory Import"
+time=2026-12-27T11:37:40.769Z level=INFO msg="Service.runDirectoryImport: starting import" path=/incoming
+time=2026-12-27T11:37:40.769Z level=INFO msg="Service.runDirectoryImport: found files to process" total=45
+time=2026-12-27T11:37:40.769Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Glass Harbor/Fault Lines/01 Fault Lines.mp3"
+time=2026-12-27T11:37:40.810Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Fault Lines" artist="[{Artist:0x219f7cae4700 Role:main}]"
+time=2026-12-27T11:37:40.854Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Fault Lines" color=green
+time=2026-12-27T11:37:40.854Z level=INFO msg=Progress percentage=2 status="Processed: 01 Fault Lines.mp3"
+time=2026-12-27T11:37:40.854Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Glass Harbor/Fault Lines/02 Aftershock.mp3"
+time=2026-12-27T11:37:40.891Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title=Aftershock artist="[{Artist:0x219f7c5df980 Role:main}]"
+time=2026-12-27T11:37:40.893Z level=INFO msg="Service.runDirectoryImport: Track Imported" title=Aftershock color=green
+time=2026-12-27T11:37:40.893Z level=INFO msg=Progress percentage=4 status="Processed: 02 Aftershock.mp3"
+time=2026-12-27T11:37:40.893Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Glass Harbor/Fault Lines/03 The Quiet Between.mp3"
+time=2026-12-27T11:37:40.934Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="The Quiet Between" artist="[{Artist:0x219f7ca40a00 Role:main}]"
+time=2026-12-27T11:37:40.935Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="The Quiet Between" color=green
+time=2026-12-27T11:37:40.935Z level=INFO msg=Progress percentage=6 status="Processed: 03 The Quiet Between.mp3"
+time=2026-12-27T11:37:40.935Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Glass Harbor/Fault Lines/04 Epicenter.mp3"
+time=2026-12-27T11:37:40.973Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title=Epicenter artist="[{Artist:0x219f7c631780 Role:main}]"
+time=2026-12-27T11:37:40.975Z level=INFO msg="Service.runDirectoryImport: Track Imported" title=Epicenter color=green
+time=2026-12-27T11:37:40.975Z level=INFO msg=Progress percentage=8 status="Processed: 04 Epicenter.mp3"
+time=2026-12-27T11:37:40.975Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Mara Quell/Blue Hour/01 Blue Hour.mp3"
+time=2026-12-27T11:37:41.011Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Blue Hour" artist="[{Artist:0x219f7ca8c000 Role:main}]"
+time=2026-12-27T11:37:41.014Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Blue Hour" color=green
+time=2026-12-27T11:37:41.014Z level=INFO msg=Progress percentage=11 status="Processed: 01 Blue Hour.mp3"
+time=2026-12-27T11:37:41.014Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Mara Quell/Concrete Bloom/01 Concrete Bloom.mp3"
+time=2026-12-27T11:37:41.053Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Concrete Bloom" artist="[{Artist:0x219f7ce4e980 Role:main}]"
+time=2026-12-27T11:37:41.055Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Concrete Bloom" color=green
+time=2026-12-27T11:37:41.055Z level=INFO msg=Progress percentage=13 status="Processed: 01 Concrete Bloom.mp3"
+time=2026-12-27T11:37:41.055Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Mara Quell/Concrete Bloom/02 Corner Store Prophet.mp3"
+time=2026-12-27T11:37:41.092Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Corner Store Prophet" artist="[{Artist:0x219f7cde4880 Role:main}]"
+time=2026-12-27T11:37:41.093Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Corner Store Prophet" color=green
+time=2026-12-27T11:37:41.093Z level=INFO msg=Progress percentage=15 status="Processed: 02 Corner Store Prophet.mp3"
+time=2026-12-27T11:37:41.093Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Mara Quell/Concrete Bloom/03 Rooftop.mp3"
+time=2026-12-27T11:37:41.137Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title=Rooftop artist="[{Artist:0x219f7ce4f800 Role:main}]"
+time=2026-12-27T11:37:41.139Z level=INFO msg="Service.runDirectoryImport: Track Imported" title=Rooftop color=green
+time=2026-12-27T11:37:41.139Z level=INFO msg=Progress percentage=17 status="Processed: 03 Rooftop.mp3"
+time=2026-12-27T11:37:41.139Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Mara Quell/Concrete Bloom/04 Late Train.mp3"
+time=2026-12-27T11:37:41.183Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Late Train" artist="[{Artist:0x219f7cf32780 Role:main}]"
+time=2026-12-27T11:37:41.185Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Late Train" color=green
+time=2026-12-27T11:37:41.185Z level=INFO msg=Progress percentage=20 status="Processed: 04 Late Train.mp3"
+time=2026-12-27T11:37:41.185Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Mara Quell/Concrete Bloom/05 Bloom (Reprise).mp3"
+time=2026-12-27T11:37:41.226Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Bloom (Reprise)" artist="[{Artist:0x219f7cde4080 Role:main}]"
+time=2026-12-27T11:37:41.228Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Bloom (Reprise)" color=green
+time=2026-12-27T11:37:41.228Z level=INFO msg=Progress percentage=22 status="Processed: 05 Bloom (Reprise).mp3"
+time=2026-12-27T11:37:41.228Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Orchid Engine/Low Orbit/01 Ascent.flac"
+time=2026-12-27T11:37:41.267Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title=Ascent artist="[{Artist:0x219f7cae5180 Role:main}]"
+time=2026-12-27T11:37:41.271Z level=INFO msg="Service.runDirectoryImport: Track Imported" title=Ascent color=green
+time=2026-12-27T11:37:41.271Z level=INFO msg=Progress percentage=24 status="Processed: 01 Ascent.flac"
+time=2026-12-27T11:37:41.271Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Orchid Engine/Low Orbit/02 Low Orbit.flac"
+time=2026-12-27T11:37:41.310Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Low Orbit" artist="[{Artist:0x219f7ca8c700 Role:main}]"
+time=2026-12-27T11:37:41.313Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Low Orbit" color=green
+time=2026-12-27T11:37:41.313Z level=INFO msg=Progress percentage=26 status="Processed: 02 Low Orbit.flac"
+time=2026-12-27T11:37:41.313Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Orchid Engine/Low Orbit/03 Weightless.flac"
+time=2026-12-27T11:37:41.360Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title=Weightless artist="[{Artist:0x219f7c563200 Role:main}]"
+time=2026-12-27T11:37:41.362Z level=INFO msg="Service.runDirectoryImport: Track Imported" title=Weightless color=green
+time=2026-12-27T11:37:41.362Z level=INFO msg=Progress percentage=28 status="Processed: 03 Weightless.flac"
+time=2026-12-27T11:37:41.362Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Orchid Engine/Low Orbit/04 Solar Wind.flac"
+time=2026-12-27T11:37:41.407Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Solar Wind" artist="[{Artist:0x219f7cde5000 Role:main}]"
+time=2026-12-27T11:37:41.409Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Solar Wind" color=green
+time=2026-12-27T11:37:41.409Z level=INFO msg=Progress percentage=31 status="Processed: 04 Solar Wind.flac"
+time=2026-12-27T11:37:41.409Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Orchid Engine/Low Orbit/05 Reentry.flac"
+time=2026-12-27T11:37:41.455Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title=Reentry artist="[{Artist:0x219f7c711680 Role:main}]"
+time=2026-12-27T11:37:41.457Z level=INFO msg="Service.runDirectoryImport: Track Imported" title=Reentry color=green
+time=2026-12-27T11:37:41.457Z level=INFO msg=Progress percentage=33 status="Processed: 05 Reentry.flac"
+time=2026-12-27T11:37:41.458Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Ruben Okafor Trio/Night at the Lantern Club/01 Opening Set.flac"
+time=2026-12-27T11:37:41.499Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Opening Set" artist="[{Artist:0x219f7c850280 Role:main}]"
+time=2026-12-27T11:37:41.503Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Opening Set" color=green
+time=2026-12-27T11:37:41.503Z level=INFO msg=Progress percentage=35 status="Processed: 01 Opening Set.flac"
+time=2026-12-27T11:37:41.503Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Ruben Okafor Trio/Night at the Lantern Club/02 Blue in Brass.flac"
+time=2026-12-27T11:37:41.554Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Blue in Brass" artist="[{Artist:0x219f7c631580 Role:main}]"
+time=2026-12-27T11:37:41.556Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Blue in Brass" color=green
+time=2026-12-27T11:37:41.556Z level=INFO msg=Progress percentage=37 status="Processed: 02 Blue in Brass.flac"
+time=2026-12-27T11:37:41.556Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Ruben Okafor Trio/Night at the Lantern Club/03 Rainy Tuesday.flac"
+time=2026-12-27T11:37:41.603Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Rainy Tuesday" artist="[{Artist:0x219f7ca40400 Role:main}]"
+time=2026-12-27T11:37:41.606Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Rainy Tuesday" color=green
+time=2026-12-27T11:37:41.606Z level=INFO msg=Progress percentage=40 status="Processed: 03 Rainy Tuesday.flac"
+time=2026-12-27T11:37:41.606Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Ruben Okafor Trio/Night at the Lantern Club/04 Walking Bass Waltz.flac"
+time=2026-12-27T11:37:41.643Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Walking Bass Waltz" artist="[{Artist:0x219f7ce4eb00 Role:main}]"
+time=2026-12-27T11:37:41.646Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Walking Bass Waltz" color=green
+time=2026-12-27T11:37:41.646Z level=INFO msg=Progress percentage=42 status="Processed: 04 Walking Bass Waltz.flac"
+time=2026-12-27T11:37:41.646Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Ruben Okafor Trio/Night at the Lantern Club/05 Last Call.flac"
+time=2026-12-27T11:37:41.687Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Last Call" artist="[{Artist:0x219f7ce92400 Role:main}]"
+time=2026-12-27T11:37:41.689Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Last Call" color=green
+time=2026-12-27T11:37:41.689Z level=INFO msg=Progress percentage=44 status="Processed: 05 Last Call.flac"
+time=2026-12-27T11:37:41.689Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Sunny Delacroix/Polaroid Summer/01 Polaroid Summer.mp3"
+time=2026-12-27T11:37:41.725Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Polaroid Summer" artist="[{Artist:0x219f7ce4fa00 Role:main}]"
+time=2026-12-27T11:37:41.728Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Polaroid Summer" color=green
+time=2026-12-27T11:37:41.728Z level=INFO msg=Progress percentage=46 status="Processed: 01 Polaroid Summer.mp3"
+time=2026-12-27T11:37:41.728Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Sunny Delacroix/Polaroid Summer/02 Cherry Soda.mp3"
+time=2026-12-27T11:37:41.770Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Cherry Soda" artist="[{Artist:0x219f7cf88c80 Role:main}]"
+time=2026-12-27T11:37:41.772Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Cherry Soda" color=green
+time=2026-12-27T11:37:41.772Z level=INFO msg=Progress percentage=48 status="Processed: 02 Cherry Soda.mp3"
+time=2026-12-27T11:37:41.772Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Sunny Delacroix/Polaroid Summer/03 Bike Ride.mp3"
+time=2026-12-27T11:37:41.811Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Bike Ride" artist="[{Artist:0x219f7cf12a00 Role:main}]"
+time=2026-12-27T11:37:41.813Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Bike Ride" color=green
+time=2026-12-27T11:37:41.813Z level=INFO msg=Progress percentage=51 status="Processed: 03 Bike Ride.mp3"
+time=2026-12-27T11:37:41.813Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Sunny Delacroix/Polaroid Summer/04 Sunburn.mp3"
+time=2026-12-27T11:37:41.852Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title=Sunburn artist="[{Artist:0x219f7cf89200 Role:main}]"
+time=2026-12-27T11:37:41.854Z level=INFO msg="Service.runDirectoryImport: Track Imported" title=Sunburn color=green
+time=2026-12-27T11:37:41.854Z level=INFO msg=Progress percentage=53 status="Processed: 04 Sunburn.mp3"
+time=2026-12-27T11:37:41.854Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Sunny Delacroix/Polaroid Summer/05 Golden Hour.mp3"
+time=2026-12-27T11:37:41.895Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Golden Hour" artist="[{Artist:0x219f7cdc6f80 Role:main}]"
+time=2026-12-27T11:37:41.897Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Golden Hour" color=green
+time=2026-12-27T11:37:41.897Z level=INFO msg=Progress percentage=55 status="Processed: 05 Golden Hour.mp3"
+time=2026-12-27T11:37:41.897Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/The Paper Lanterns/Harbor Lights/01 Harbor Lights.flac"
+time=2026-12-27T11:37:41.944Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Harbor Lights" artist="[{Artist:0x219f7cf13900 Role:main}]"
+time=2026-12-27T11:37:41.948Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Harbor Lights" color=green
+time=2026-12-27T11:37:41.948Z level=INFO msg=Progress percentage=57 status="Processed: 01 Harbor Lights.flac"
+time=2026-12-27T11:37:41.948Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/The Paper Lanterns/Harbor Lights/02 Saltwater Letters.flac"
+time=2026-12-27T11:37:41.996Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Saltwater Letters" artist="[{Artist:0x219f7ce93400 Role:main}]"
+time=2026-12-27T11:37:42.006Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Saltwater Letters" color=green
+time=2026-12-27T11:37:42.006Z level=INFO msg=Progress percentage=60 status="Processed: 02 Saltwater Letters.flac"
+time=2026-12-27T11:37:42.006Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/The Paper Lanterns/Harbor Lights/03 The Long Way Home.flac"
+time=2026-12-27T11:37:42.045Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="The Long Way Home" artist="[{Artist:0x219f7d02e180 Role:main}]"
+time=2026-12-27T11:37:42.047Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="The Long Way Home" color=green
+time=2026-12-27T11:37:42.047Z level=INFO msg=Progress percentage=62 status="Processed: 03 The Long Way Home.flac"
+time=2026-12-27T11:37:42.047Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/The Paper Lanterns/Harbor Lights/04 Lantern Song.flac"
+time=2026-12-27T11:37:42.098Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Lantern Song" artist="[{Artist:0x219f7d02f000 Role:main}]"
+time=2026-12-27T11:37:42.101Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Lantern Song" color=green
+time=2026-12-27T11:37:42.101Z level=INFO msg=Progress percentage=64 status="Processed: 04 Lantern Song.flac"
+time=2026-12-27T11:37:42.101Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/The Paper Lanterns/Harbor Lights/05 Gulls.flac"
+time=2026-12-27T11:37:42.151Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title=Gulls artist="[{Artist:0x219f7cf68880 Role:main}]"
+time=2026-12-27T11:37:42.154Z level=INFO msg="Service.runDirectoryImport: Track Imported" title=Gulls color=green
+time=2026-12-27T11:37:42.154Z level=INFO msg=Progress percentage=66 status="Processed: 05 Gulls.flac"
+time=2026-12-27T11:37:42.154Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/The Paper Lanterns/Harbor Lights/06 Low Tide.flac"
+time=2026-12-27T11:37:42.198Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Low Tide" artist="[{Artist:0x219f7d02fe80 Role:main}]"
+time=2026-12-27T11:37:42.200Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Low Tide" color=green
+time=2026-12-27T11:37:42.200Z level=INFO msg=Progress percentage=68 status="Processed: 06 Low Tide.flac"
+time=2026-12-27T11:37:42.200Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/The Paper Lanterns/Harbor Lights/07 Northern Shore.flac"
+time=2026-12-27T11:37:42.241Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Northern Shore" artist="[{Artist:0x219f7d07ae00 Role:main}]"
+time=2026-12-27T11:37:42.244Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Northern Shore" color=green
+time=2026-12-27T11:37:42.244Z level=INFO msg=Progress percentage=71 status="Processed: 07 Northern Shore.flac"
+time=2026-12-27T11:37:42.244Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Various Artists/Lunar Grid Sampler Vol. 1/01 Grid Lock (Velvet Static).mp3"
+time=2026-12-27T11:37:42.283Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Grid Lock" artist="[{Artist:0x219f7cee6380 Role:main}]"
+time=2026-12-27T11:37:42.288Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Grid Lock" color=green
+time=2026-12-27T11:37:42.288Z level=INFO msg=Progress percentage=73 status="Processed: 01 Grid Lock (Velvet Static).mp3"
+time=2026-12-27T11:37:42.288Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Various Artists/Lunar Grid Sampler Vol. 1/02 Satellite (Orchid Engine).mp3"
+time=2026-12-27T11:37:42.327Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title=Satellite artist="[{Artist:0x219f7cf69a00 Role:main}]"
+time=2026-12-27T11:37:42.328Z level=INFO msg="Service.runDirectoryImport: Track Imported" title=Satellite color=green
+time=2026-12-27T11:37:42.328Z level=INFO msg=Progress percentage=75 status="Processed: 02 Satellite (Orchid Engine).mp3"
+time=2026-12-27T11:37:42.328Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Various Artists/Lunar Grid Sampler Vol. 1/03 Night Bus (Kite Collective).mp3"
+time=2026-12-27T11:37:42.362Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Night Bus" artist="[{Artist:0x219f7cdc7e80 Role:main}]"
+time=2026-12-27T11:37:42.368Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Night Bus" color=green
+time=2026-12-27T11:37:42.368Z level=INFO msg=Progress percentage=77 status="Processed: 03 Night Bus (Kite Collective).mp3"
+time=2026-12-27T11:37:42.369Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Velvet Static/Neon Tides/01 Midnight Arcade.flac"
+time=2026-12-27T11:37:42.410Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Midnight Arcade" artist="[{Artist:0x219f7d23f080 Role:main}]"
+time=2026-12-27T11:37:42.414Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Midnight Arcade" color=green
+time=2026-12-27T11:37:42.414Z level=INFO msg=Progress percentage=80 status="Processed: 01 Midnight Arcade.flac"
+time=2026-12-27T11:37:42.414Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Velvet Static/Neon Tides/02 Chrome Horizon.flac"
+time=2026-12-27T11:37:42.459Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Chrome Horizon" artist="[{Artist:0x219f7d07bc80 Role:main}]"
+time=2026-12-27T11:37:42.462Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Chrome Horizon" color=green
+time=2026-12-27T11:37:42.462Z level=INFO msg=Progress percentage=82 status="Processed: 02 Chrome Horizon.flac"
+time=2026-12-27T11:37:42.462Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Velvet Static/Neon Tides/03 Neon Tides.flac"
+time=2026-12-27T11:37:42.512Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Neon Tides" artist="[{Artist:0x219f7d0f0c00 Role:main}]"
+time=2026-12-27T11:37:42.515Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Neon Tides" color=green
+time=2026-12-27T11:37:42.515Z level=INFO msg=Progress percentage=84 status="Processed: 03 Neon Tides.flac"
+time=2026-12-27T11:37:42.515Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Velvet Static/Neon Tides/04 Pulse Runner.flac"
+time=2026-12-27T11:37:42.560Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Pulse Runner" artist="[{Artist:0x219f7d1c2a00 Role:main}]"
+time=2026-12-27T11:37:42.562Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Pulse Runner" color=green
+time=2026-12-27T11:37:42.562Z level=INFO msg=Progress percentage=86 status="Processed: 04 Pulse Runner.flac"
+time=2026-12-27T11:37:42.562Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Velvet Static/Neon Tides/05 Afterglow Drive.flac"
+time=2026-12-27T11:37:42.607Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Afterglow Drive" artist="[{Artist:0x219f7d1c3000 Role:main}]"
+time=2026-12-27T11:37:42.609Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Afterglow Drive" color=green
+time=2026-12-27T11:37:42.609Z level=INFO msg=Progress percentage=88 status="Processed: 05 Afterglow Drive.flac"
+time=2026-12-27T11:37:42.609Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Velvet Static/Neon Tides/06 Static Hearts.flac"
+time=2026-12-27T11:37:42.651Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Static Hearts" artist="[{Artist:0x219f7d23ed80 Role:main}]"
+time=2026-12-27T11:37:42.653Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Static Hearts" color=green
+time=2026-12-27T11:37:42.653Z level=INFO msg=Progress percentage=91 status="Processed: 06 Static Hearts.flac"
+time=2026-12-27T11:37:42.653Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Velvet Static/Signal Lost/01 Signal Lost.mp3"
+time=2026-12-27T11:37:42.692Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Signal Lost" artist="[{Artist:0x219f7d23fc80 Role:main}]"
+time=2026-12-27T11:37:42.695Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Signal Lost" color=green
+time=2026-12-27T11:37:42.695Z level=INFO msg=Progress percentage=93 status="Processed: 01 Signal Lost.mp3"
+time=2026-12-27T11:37:42.695Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Velvet Static/Signal Lost/02 Dead Air.mp3"
+time=2026-12-27T11:37:42.734Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Dead Air" artist="[{Artist:0x219f7cae4f00 Role:main}]"
+time=2026-12-27T11:37:42.736Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Dead Air" color=green
+time=2026-12-27T11:37:42.736Z level=INFO msg=Progress percentage=95 status="Processed: 02 Dead Air.mp3"
+time=2026-12-27T11:37:42.736Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Velvet Static/Signal Lost/03 Carrier Wave.mp3"
+time=2026-12-27T11:37:42.772Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Carrier Wave" artist="[{Artist:0x219f7c5f9d80 Role:main}]"
+time=2026-12-27T11:37:42.773Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Carrier Wave" color=green
+time=2026-12-27T11:37:42.773Z level=INFO msg=Progress percentage=97 status="Processed: 03 Carrier Wave.mp3"
+time=2026-12-27T11:37:42.773Z level=INFO msg="Service.runDirectoryImport: processing file" trackToImport="/incoming/Velvet Static/Signal Lost/04 Off the Grid.mp3"
+time=2026-12-27T11:37:42.807Z level=INFO msg="Service.runDirectoryImport: Decided to import track" reason="track didn't exists in the library" title="Off the Grid" artist="[{Artist:0x219f7cde4f00 Role:main}]"
+time=2026-12-27T11:37:42.809Z level=INFO msg="Service.runDirectoryImport: Track Imported" title="Off the Grid" color=green
+time=2026-12-27T11:37:42.809Z level=INFO msg=Progress percentage=100 status="Processed: 04 Off the Grid.mp3"
+time=2026-12-27T11:37:42.809Z level=INFO msg=Progress percentage=100 status="Import completed"
+time=2026-12-27T11:37:42.809Z level=INFO msg="Directory import finished. Processed 45 tracks (45 imported, 0 queued, 0 skipped, 0 errors)."
+time=2026-12-27T11:37:42.809Z level=INFO msg="Job finished successfully" name="Directory Import"
